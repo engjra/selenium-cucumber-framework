@@ -1,0 +1,9 @@
+target/
+.m2-repo/
+.idea/
+*.iml
+.env
+.env.*
+!.env.example
+**/selenium-debug/
+**/.wdm-cache/
