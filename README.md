@@ -67,3 +67,4 @@ mvn test -Dtest=runners.FullTestRunner
 ## Policy
 
 Do not commit real passwords, API keys, preview codes, or internal URLs. Use `env.example` for keys only; keep secrets in CI secrets or a local `.env` (gitignored).
+ sekenium-cucumber-pom
